@@ -5,6 +5,8 @@ Fork and clone the repository on your machine:
   cd dotty
 ```
 
+You need to have scala source in "../scala"
+
 And then, in the console:
 ```
   sbt compile
