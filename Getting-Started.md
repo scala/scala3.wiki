@@ -16,7 +16,7 @@ sbt test
 
 ### To use the Scala IDE:
 ```
-  sbt eclipse
+sbt eclipse
 ```
 Notes: 
  * You will need the Scala IDE for 2.11.0-M7
