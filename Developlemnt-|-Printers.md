@@ -1,0 +1,1 @@
+Printers are in https://github.com/lampepfl/dotty/blob/master/src/dotty/tools/dotc/config/Printers.scala. You can enable or disable them at will.
