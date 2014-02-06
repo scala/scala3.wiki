@@ -1,17 +1,17 @@
 ### To get started:
 Fork and clone the repository on your machine:
 ```
-  git clone git@github.com:<your github username>/dotty.git
-  cd dotty
+git clone git@github.com:<your github username>/dotty.git
+cd dotty
 ```
 
 You need to have scala source in "../scala"
 
 And then, in the console:
 ```
-  sbt compile
-  sbt run
-  sbt test
+sbt compile
+sbt run
+sbt test
 ```
 
 ### To use the Scala IDE:
