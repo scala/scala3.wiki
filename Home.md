@@ -1,3 +1,3 @@
 Welcome to the dotty wiki!
 
-Page index / Navigation is on the right side of the page.
+Page index / navigation is on the right side of the page.
