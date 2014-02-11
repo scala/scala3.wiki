@@ -32,3 +32,8 @@ A `SymDenotation` is an extended denotation that has symbol-specific properties 
   * `tree.denot` is `tree.tpe.denot` where the `tpe` is a `NamdedType` (see next point)
 * Subclasses of `DenotingTree` (`Template`, `ValDef`, `DefDef`, `Select`, `Ident`, etc.) have a `NamedType`, which has a `denot` field. The denotation has a symbol.
   * The `denot` of a `NamedType` (prefix + name) for the current period is obtained from the symbol that the type refers to. This symbol is searched using `prefix.member(name)`.
+
+
+### Type
+
+`@todo`
