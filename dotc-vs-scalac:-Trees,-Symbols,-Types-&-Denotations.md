@@ -11,6 +11,10 @@ A `Denotation` is the result of a name lookup during a given period
 * Denotations may be overloaded (`MultiDenotation`). In this case the symbol may be `NoSymbol` (the two variants have symbols).
 * Non-overloaded denotations have an `info`
 
+#### Denotation vs. SymDenotation
+
+`@todo`
+
 ### Symbol
 
 * `Symbol` instances have a `SymDenotation`
