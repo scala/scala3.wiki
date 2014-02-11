@@ -4,5 +4,5 @@
 * **Internals**  
   * [Migrating Code from Scalac](https://github.com/lampepfl/dotty/wiki/Migrating-Code-from-Scalac)
   * [Logging](https://github.com/lampepfl/dotty/wiki/Logging)  
-  * [Trees, Symbols, Types & Denotations](https://github.com/lampepfl/dotty/wiki/Trees,-Symbols,-Types-&-Denotations)
+  * [dotc vs scalac: Trees, Symbols, Types & Denotations](https://github.com/lampepfl/dotty/wiki/dotc-vs-scalac:-Trees,-Symbols,-Types-&-Denotations)
   * [Contexts](https://github.com/lampepfl/dotty/wiki/Contexts)
