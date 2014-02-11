@@ -15,11 +15,12 @@ sbt test
 ```
 
 ### To use the Scala IDE:
-```
-sbt eclipse
-```
-Notes: 
- * You will need the Scala IDE for 2.11.0-M7
+
+Run `sbt eclipse` to generate the project definition files.
+
+Notes:
+ * Download Eclipse Standard 4.3 (Kepler) or 4.2 (Juno)
+ * You will need the Scala IDE for **Scala 2.11** (currently not yet released; use a [milestone](http://scala-ide.org/download/milestone.html) or a [nightly build](http://scala-ide.org/download/nightly.html)).
  * There are 2 spurious version incompatibility warnings
  * To run dotty in Eclipse:
    * Navigate to `dotty.tools.dotc.Main`
