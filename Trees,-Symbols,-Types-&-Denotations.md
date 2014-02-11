@@ -6,7 +6,7 @@ Differences between Scalac / Dotc
     * Denotations may be overloaded (`MultiDenotation`). In this case the symbol may be `NoSymbol` (the two variants have symbols).
     * Non-overloaded denotations have an `info`.
 
-  * Each `Symbol` has a `SymDenotation`
+  * `Symbol` instances have a `SymDenotation`
 
   * Trees don't have symbols.
   * Subclasses of `DenotingTree` (`Template`, `ValDef`, `DefDef`, `Select`, `Ident`, etc.) have a `NamedType`, which has a `denot` field. The denotation has a symbol.
