@@ -1,5 +1,3 @@
-Differences between Scalac / Dotc
-
 Overview explanation how symbols, named types and denotations hang together: [Denotations.scala:22](https://github.com/lampepfl/dotty/blob/master/src/dotty/tools/dotc/core/Denotations.scala#L22)
 
 ### Denotation
