@@ -19,7 +19,7 @@ sbt test
 Run `sbt eclipse` to generate the project definition files.
 
 Notes:
- * Download Eclipse Standard 4.3 (Kepler) or 4.2 (Juno)
+ * Download Eclipse Standard [4.3.x (Kepler)](http://www.eclipse.org/downloads/packages/eclipse-standard-431/keplersr1) or [4.2.x (Juno)](http://www.eclipse.org/downloads/packages/eclipse-classic-422/junosr2)
  * You will need the Scala IDE for **Scala 2.11** (currently not yet released; use a [milestone](http://scala-ide.org/download/milestone.html) or a [nightly build](http://scala-ide.org/download/nightly.html)).
  * There are 2 spurious version incompatibility warnings
  * To run dotty in Eclipse:
