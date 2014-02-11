@@ -13,11 +13,17 @@ A `Denotation` is the result of a name lookup during a given period
 
 #### Denotation vs. SymDenotation
 
-`@todo`
+A `SymDenotation` is an extended denotation that has symbol-specific properties (that may change over phases)
+* `flags`
+* `annotations`
+* `info`
+
+`SymDenotation` implements lazy types (similar to scalac). The type completer assigns the denotation's `info`.
 
 ### Symbol
 
 * `Symbol` instances have a `SymDenotation`
+* Most symbol properties in scalac are now in the denotation (in dotc)
 
 ### Tree
 
