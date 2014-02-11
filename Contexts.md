@@ -28,15 +28,16 @@ Other phases need a context for many things, for example to access the denotatio
 
 * Nested contexts should be named `ctx` to enable implicit shadowing:
 
+```scala
+scala> class A
 
-    scala> class A
-    
-    scala> def foo(implicit a: A) { def bar(implicit b: A) { println(implicitly[A]) } }
-    <console>:8: error: ambiguous implicit values:
-     both value a of type A
-     and value b of type A
-     match expected type A
-           def foo(implicit a: A) { def bar(implicit b: A) { println(implicitly[A]) } }
-    
-    scala> def foo(implicit a: A) { def bar(implicit a: A) { println(implicitly[A]) } }
-    foo: (implicit a: A)Unit
+scala> def foo(implicit a: A) { def bar(implicit b: A) { println(implicitly[A]) } }
+<console>:8: error: ambiguous implicit values:
+ both value a of type A
+ and value b of type A
+ match expected type A
+       def foo(implicit a: A) { def bar(implicit b: A) { println(implicitly[A]) } }
+
+scala> def foo(implicit a: A) { def bar(implicit a: A) { println(implicitly[A]) } }
+foo: (implicit a: A)Unit
+```
