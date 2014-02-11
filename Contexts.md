@@ -11,9 +11,11 @@ The `Context` contains the state of the compiler, for example
 ### Contexts in the typer
 The type checker passes contexts through all methods and adapts fields where necessary, e.g.
 
-    ...
-    case tree: untpd.Block => typedBlock(desugar.block(tree), pt)(ctx.fresh.withNewScope)
-    ...
+```scala
+...
+case tree: untpd.Block => typedBlock(desugar.block(tree), pt)(ctx.fresh.withNewScope)
+...
+```
 
 A number of fields in the context are typer-specific (`mode`, `typerState`).
 
