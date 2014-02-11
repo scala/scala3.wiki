@@ -5,4 +5,4 @@
 
 ### Logging
 
-* `debuglog`
+* `debuglog(msg)` => `Printers.somePrinter.println(msg)`
