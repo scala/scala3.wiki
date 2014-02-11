@@ -1,4 +1,4 @@
-### Contents
+**Contents**
 
 * [Getting Started](https://github.com/lampepfl/dotty/wiki/Getting-Started)  
 * **Internals**  
