@@ -28,6 +28,7 @@ Other phases need a context for many things, for example to access the denotatio
 
 * Nested contexts should be named `ctx` to enable implicit shadowing:
 
+
     scala> class A
     
     scala> def foo(implicit a: A) { def bar(implicit b: A) { println(implicitly[A]) } }
