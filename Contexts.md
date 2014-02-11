@@ -1,11 +1,11 @@
-The `Context` contains the global state of the compiler, for example
+The `Context` contains the state of the compiler, for example
   * `period` (run and phase id)
-  * `mode` (type checking mode)
-  * `typerState` (for example undetermined type variables)
   * `compilationUnit`
+  * `phase`
   * `tree` (current tree)
   * `typer` (current typer)
-  * `phase`
+  * `mode` (type checking mode)
+  * `typerState` (for example undetermined type variables)
   * ...
 
 ### Contexts in the typer
