@@ -11,7 +11,7 @@ A `Denotation` is the result of a name lookup during a given period
 * Denotations may be overloaded (`MultiDenotation`). In this case the symbol may be `NoSymbol` (the two variants have symbols).
 * Non-overloaded denotations have an `info`
 
-Denotations of methods have a signature ([Signature.scala:7](https://github.com/lampepfl/dotty/blob/master/src/dotty/tools/dotc/core/Signature.scala#L7)), which uniquely identifies overloaded methods (prefix + name is not enough).
+Denotations of methods have a signature ([Signature.scala:7](https://github.com/lampepfl/dotty/blob/master/src/dotty/tools/dotc/core/Signature.scala#L7)), which uniquely identifies overloaded methods.
 
 #### Denotation vs. SymDenotation
 
