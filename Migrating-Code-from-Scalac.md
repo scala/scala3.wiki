@@ -1,6 +1,6 @@
 ### Member Lookup
 
-`tpe.member(name)` now returns a `Denotation`, not a `Symbol`. If no member is found it returns `NoDenotation` (instead of `NoSymbol).
+`tpe.member(name)` now returns a `Denotation`, not a `Symbol`. If no member is found it returns `NoDenotation` (instead of `NoSymbol`).
 
 
 ### Logging, Error Reporting, Failures
