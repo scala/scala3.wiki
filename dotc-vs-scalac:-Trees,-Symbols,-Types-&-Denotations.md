@@ -27,6 +27,34 @@ A `SymDenotation` is an extended denotation that has symbol-specific properties 
 * `Symbol` instances have a `SymDenotation`
 * Most symbol properties in scalac are now in the denotation (in dotc)
 
+Most of the `isFooBar` properties in scalac don't exist anymore in dotc. Use flag tests instead, for example
+
+```scala
+if (sym.isPackageClass)         // scalac
+if (sym is Flags.PackageClass)  // dotc (*)
+```
+
+
+`(*)` Symbols are implicitly converted to their denotation. Each `SymDeotation` has flags that can be queried using the `is` method.
+
+### Flags
+
+* Flags are instances of the value class `FlagSet`, which encapsulates a `Long`.
+* Each flag is either valid for types, terms, or both.
+
+````
+000..0001000..01
+        ^     ^^
+        flag  | \
+              |  valid for term
+              valid for type
+```
+
+* Example: `Module` is valid for both module values and module classes, `ModuleVal` / `ModuleClass` for either of the two.
+* `flags.is(Method | Param)`: true if `flags` has either of the two
+* `flags.is(allOf(Method | Deferred))`: true if `flags` has both. `allOf` creates a `FlagConjunction`, so a different overload of `is` is chosen.
+  * Careful: `flags.is(Method & Deferred)` is always true, because `Method & Deferred` is empty.
+
 ### Tree
 
 * Trees don't have symbols
