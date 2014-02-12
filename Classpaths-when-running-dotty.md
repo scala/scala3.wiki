@@ -35,4 +35,4 @@ sun.misc.Launcher$ExtClassLoader@58e862c
 file:/usr/lib/jvm/java-7-oracle/jre/lib/ext/sunpkcs11.jar:file:/usr/lib/jvm/java-7-oracle/jre/lib/ext/localedata.jar:file:/usr/lib/jvm/java-7-oracle/jre/lib/ext/zipfs.jar:file:/usr/lib/jvm/java-7-oracle/jre/lib/ext/sunec.jar:file:/usr/lib/jvm/java-7-oracle/jre/lib/ext/sunjce_provider.jar:file:/usr/lib/jvm/java-7-oracle/jre/lib/ext/dnsns.jar
 =====================================================
 ```
-This explains why we need to set the bootclasspath separately in sbt -- scala and dotty only pick up the last 2 entries, not the first 3...
+Since scala/dotty only pick up `java.class.path` and `sun.boot.class.path`, it's clear why dotty in sbt and Eclipse unless we set the boot classpath explicitly.
