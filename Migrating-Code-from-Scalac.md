@@ -2,6 +2,9 @@
 
 `tpe.member(name)` now returns a `Denotation`, not a `Symbol`. If no member is found it returns `NoDenotation` (instead of `NoSymbol`).
 
+### Symbol Properties
+
+Most `sym.isProperty` methods don't exist in dotc, test for flags instead. See [dotc vs scalac: Trees, Symbols, Types & Denotations](https://github.com/lampepfl/dotty/wiki/dotc-vs-scalac:-Trees,-Symbols,-Types-&-Denotations).
 
 ### Logging, Error Reporting, Failures
 
