@@ -30,7 +30,7 @@ There is an implicit conversion
 core.Symbols.toDenot(sym: Symbol)(implicit ctx: Context): SymDenotation
 ```
 
-Because the class `Symbol` is defined in the object `core.Symbols`, the implicit conversion does **not** need to be imported, it is part of the implicit scope of class `Symbol` (check the Scala spec). However, it can only be applied if an implicit `Context` is in scope.
+Because the class `Symbol` is defined in the object `core.Symbols`, the implicit conversion does **not** need to be imported, it is part of the implicit scope of the type `Symbol` (check the Scala spec). However, it can only be applied if an implicit `Context` is in scope.
 
 ### Symbol
 
