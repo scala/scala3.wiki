@@ -23,12 +23,3 @@ BCodeIdiomatic     ---------------->        utilities for code generation, e.g. 
      |
   BCodeGlue        ---------------->        BType class, predefined BTypes
 ```
-object GenBCode
-  - extends BCodeSyncAndTry              // class SyncAndTryBuilder, which extends PlainBodyBuilder
-    - extends BCodeBodyBuilder           // class PlainBodyBuilder, which extends PlainSkelBuilder
-      - extends BCodeBodyBuilder         // class PlainSkelBuilder, which extends BCClassGen, BCAnnotGen, ..., BCJGenSigGen
-        - extends BCodeHelpers           // traits BCClassGen, BCAnnotGen, ..., BCJGenSigGen
-          - extends BCodeTypes 
-          - extends BytecodeWriters
-  - class BCodePhase                     // phase added to compiler
-```
