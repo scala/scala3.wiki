@@ -13,8 +13,8 @@ BCodeSkelBuilder   ---------------->        PlainSkelBuilder
      |                                       /      |       \
  BCodeHelpers      ---------------->  BCClassGen BCAnnotGen ...  (more components)
      |       \      \-------------->  helper methods
-     |         \     \------------->  JMirrorBuilder, JBeanInfoBuilder (uses some components, e.g. BCInnerClassGen)
-                \
+     |        \      \------------->  JMirrorBuilder, JBeanInfoBuilder (uses some components, e.g. BCInnerClassGen)
+               \
      |   BytecodeWriters  --------->        methods and classes to write byte code files
      |
  BCodeTypes        ---------------->        maps and fields for common BTypes, class Tracked, methods to collect information on classes, tests for BTypes (conforms), ...
