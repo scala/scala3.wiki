@@ -77,7 +77,9 @@ So that (c) can remain oblivious to what AST trees contain, some bookkeepers are
 
 To understand how it's built, see:
 
-  final def exemplar(csym0: Symbol): Tracked = {
+```scala
+final def exemplar(csym0: Symbol): Tracked = { ... }
+```
 
 Details in BCodeTypes.scala
 
