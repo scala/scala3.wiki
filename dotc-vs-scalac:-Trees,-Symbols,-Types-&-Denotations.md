@@ -76,4 +76,6 @@ if (sym is Flags.PackageClass)  // dotc (*)
 
 ### Type
 
+ * `MethodType(paramSyms, resultType)` from scalac => `mt @ MethodType(paramNames, paramTypes)`. Result type is `mt.resultType`
+
 `@todo`
