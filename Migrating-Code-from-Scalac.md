@@ -1,3 +1,8 @@
+### Minor tweaks
+
+ * `sym.linkedClassOfClass` => `sym.linkedClass`
+ * `definitions` => `ctx.definitions`
+
 ### Member Lookup
 
 `tpe.member(name)` and `tpe.decl(name)` now return a `Denotation`, not a `Symbol`. If no definition is found they return `NoDenotation` (instead of `NoSymbol`).
