@@ -48,7 +48,7 @@ Type -+- ProxyType --+- NamedType ----+--- TypeRef
  `A | B`                   | `OrType(A, B)`
  `p { refinedName }`       | `RefinedType(p, refinedName)`
  type of the value `super` | `SuperType`
- `type T >: hi <: lo`      | `TypeRef` with underlying type `TypeBounds(lo, hi)`
+ `type T >: B <: A`      | `TypeRef` with underlying type `TypeBounds(A, B)`
  `class p.C ...`           | `ClassInfo(p, C, ...)`
 
 ### Representation of methods
