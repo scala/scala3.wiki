@@ -46,6 +46,7 @@ Type -+- ProxyType --+- NamedType ----+--- TypeRef
  `this.type`               | `ThisType`
  `A & B`                   | `AndType(A, B)`
  `A | B`                   | `OrType(A, B)`
+ `=> T`                    | `ExprType(T)`
  `p { refinedName }`       | `RefinedType(p, refinedName)`
  type of the value `super` | `SuperType`
  `type T >: A <: B`      | `TypeRef` with underlying type `TypeBounds(A, B)`
