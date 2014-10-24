@@ -42,7 +42,7 @@ Type -+- ProxyType --+- NamedType ----+--- TypeRef
  ------------------------- | -----------------------------
  `p.x.type`                | `TermRef(p, x)`
  `p#T`                     | `TypeRef(p, T)`
- `p.x.type#T` == `p.x.T`   | `TypeRef(TermRef(p, x), T)`
+ `p.x.T` == `p.x.type#T`   | `TypeRef(TermRef(p, x), T)`
  `this.type`               | `ThisType`
  `A & B`                   | `AndType(A, B)`
  `A | B`                   | `OrType(A, B)`
