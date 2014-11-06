@@ -67,3 +67,6 @@ MethodType(List("x", "y"), List(PolyParam(p, 0),
           (TypeRef(TermRef(ThisType(TypeRef(NoPrefix,<root>)),scala),
                            Unit))
 ```
+
+## Source Code
+* [dotty/tools/dotc/core/Types.scala](https://github.com/lampepfl/dotty/blob/master/src/dotty/tools/dotc/core/Types.scala)
