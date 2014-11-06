@@ -62,6 +62,8 @@ val p = PolyType(List("A", "B"))(
     List(TypeBounds(Nothing, Any),
          TypeBounds(Nothing, Ord[A])))
 
-MethodType(List("x", "y"), List(PolyParam(p, 0), PolyParam(p, 1)))
-          (TypeRef(TermRef(ThisType(TypeRef(NoPrefix,<root>)),scala),Unit))
+MethodType(List("x", "y"), List(PolyParam(p, 0),
+                                PolyParam(p, 1)))
+          (TypeRef(TermRef(ThisType(TypeRef(NoPrefix,<root>)),scala),
+                           Unit))
 ```
