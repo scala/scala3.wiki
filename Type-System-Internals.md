@@ -58,8 +58,10 @@ def f[A, B <: Ord[A]](x: A, y: B): Unit
 ```
 is represented as:
 ```scala
-val p = PolyType(List("A", "B"))(List(TypeBounds(Nothing, Any), TypeBounds(Nothing, Ord[A])))
+val p = PolyType(List("A", "B"))(
+    List(TypeBounds(Nothing, Any),
+         TypeBounds(Nothing, Ord[A])))
 
 MethodType(List("x", "y"), List(PolyParam(p, 0), PolyParam(p, 1)))
-  (TypeRef(TermRef(ThisType(TypeRef(NoPrefix,<root>)),scala),Unit))
+          (TypeRef(TermRef(ThisType(TypeRef(NoPrefix,<root>)),scala),Unit))
 ```
