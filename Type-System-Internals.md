@@ -1,3 +1,5 @@
+The types are defined in [dotty/tools/dotc/core/Types.scala](https://github.com/lampepfl/dotty/blob/master/src/dotty/tools/dotc/core/Types.scala)
+
 ## Class diagrams
 - [Simplified class diagram](https://martres.me/dotty-types-simplified.pdf)
 - [Complete class diagram](https://martres.me/dotty-types.pdf)
@@ -68,5 +70,29 @@ MethodType(List("x", "y"), List(PolyParam(p, 0),
                            Unit))
 ```
 
-## Source Code
-* [dotty/tools/dotc/core/Types.scala](https://github.com/lampepfl/dotty/blob/master/src/dotty/tools/dotc/core/Types.scala)
+## Subtyping checks
+`topLevelSubType(tp1, tp2)` in [dotty/tools/dotc/core/TypeComparer.scala](https://github.com/lampepfl/dotty/blob/master/src/dotty/tools/dotc/core/TypeComparer.scala) checks if tp1 is a subtype of tp2.
+### Type rebasing
+Consider [tests/pos/refinedSubtyping.scala](https://github.com/lampepfl/dotty/blob/master/tests/pos/refinedSubtyping.scala):
+```scala
+class Test {
+
+  class C { type T; type Coll }
+
+  type T1 = C { type T = Int }
+
+  type T11 = T1 { type Coll = Set[Int] }
+
+  type T2 = C { type Coll = Set[T] }
+
+  type T22 = T2 { type T = Int }
+
+  var x: T11 = _
+  var y: T22 = _
+
+  x = y
+  y = x
+
+}
+```
+We want to do the subtyping checks recursively, it would be nice if we could check if T22 <: T11 by first checking if T2 <: T1, for this to work we need to remember that T2#T is really T22#T. This procedure is called rebasing and is done by storing refined names in `pendingRefinedBases:` and looking them up using `rebase`.
