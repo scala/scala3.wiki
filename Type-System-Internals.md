@@ -3,8 +3,8 @@
 - [Complete class diagram](https://martres.me/dotty-types.pdf)
 
 ## Proxy types and ground types
-A type which inherits TypeProxy is a proxy for another type accessible using the
-`underlying` method, other types are called ground types and inherit `CachedGroundType`
+A type which inherits `TypeProxy` is a proxy for another type accessible using the
+`underlying` method, other types are called _ground_ types and inherit `CachedGroundType`
 or `UncachedGroundType`.
 ```
 Type -+- ProxyType --+- NamedType ----+--- TypeRef
