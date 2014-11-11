@@ -95,4 +95,4 @@ class Test {
 
 }
 ```
-We want to do the subtyping checks recursively. It would be nice if we could check if `T22 <: T11` by first checking if `T2 <: T1`, for this to work we need to remember that `T2#T` is really `T22#T`. This procedure is called rebasing and is done by storing refined names in `pendingRefinedBases` and looking them up using `rebase`.
+We want to do the subtyping checks recursively, since it would be nice if we could check if `T22 <: T11` by first checking if `T2 <: T1`. To achieve this recursive subtyping check, we remember that `T2#T` is really `T22#T`. This procedure is called rebasing and is done by storing refined names in `pendingRefinedBases` and looking them up using `rebase`.
