@@ -63,7 +63,8 @@ is represented as:
 val p = PolyType(List("A", "B"))(
   List(TypeBounds(Nothing, Any),
        TypeBounds(Nothing,
-                  RefinedType(Ordering, scala$math$Ordering$$T, TypeAlias(PolyParam(p, 0))))),
+         RefinedType(Ordering,
+           scala$math$Ordering$$T, TypeAlias(PolyParam(p, 0))))),
   m)
 
 val m = MethodType(List("x", "y"),
