@@ -61,15 +61,17 @@ def f[A, B <: Ord[A]](x: A, y: B): Unit
 is represented as:
 ```scala
 val p = PolyType(List("A", "B"))(
-    List(TypeBounds(Nothing, Any),
-         TypeBounds(Nothing, Ord[A])))
+  List(TypeBounds(Nothing, Any),
+       TypeBounds(Nothing,
+                  RefinedType(Ordering, scala$math$Ordering$$T, TypeAlias(PolyParam(p, 0))))),
+  m)
 
-MethodType(List("x", "y"), List(PolyParam(p, 0),
-                                PolyParam(p, 1)))
-          (TypeRef(TermRef(ThisType(TypeRef(NoPrefix,<root>)),scala),
-                           Unit))
+val m = MethodType(List("x", "y"),
+  List(PolyParam(p, 0), PolyParam(p, 1)))(Unit)
 ```
+(This is a slightly simplified version, e.g. we write ```Unit``` instead of ```TypeRef(TermRef(ThisType(TypeRef(NoPrefix,<root>)),scala),Unit)```).
 
+Note that a PolyParam refers to a type variable using its index (here A is 0 and B is 1).
 ## Subtyping checks
 `topLevelSubType(tp1, tp2)` in [dotty/tools/dotc/core/TypeComparer.scala](https://github.com/lampepfl/dotty/blob/master/src/dotty/tools/dotc/core/TypeComparer.scala) checks if `tp1` is a subtype of `tp2`.
 ### Type rebasing
