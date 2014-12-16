@@ -44,4 +44,4 @@ Dotty's type system is based on the [DOT calculus](http://lampwww.epfl.ch/~amin/
     Note that `A <: StructuralA`
 
 # Differences between DOT and Dotty for the types they have in common
-- The exact rules for what constitute a valid refinement type are not fixed yet, see [checkRefinementNonCyclic](https://github.com/lampepfl/dotty/blob/master/src/dotty/tools/dotc/typer/Checking.scala#L156).
+- The exact rules for what constitute a valid refinement type in Dotty are not fixed yet, see [checkRefinementNonCyclic](https://github.com/lampepfl/dotty/blob/master/src/dotty/tools/dotc/typer/Checking.scala#L156).
