@@ -7,7 +7,8 @@ Dotty's type system is based on the [DOT calculus](http://lampwww.epfl.ch/~amin/
 - Singleton types like `x.type` (see [SLS 3.2.1](http://www.scala-lang.org/files/archive/spec/2.11/03-types.html#singleton-types))
   * The compiler has to be careful to detect cyclic type definitions involving singleton types like [tests/neg/cycles.scala](https://github.com/lampepfl/dotty/blob/master/tests/neg/cycles.scala)
 - Type projections like `T#X` (see [SLS 3.2.2](http://www.scala-lang.org/files/archive/spec/2.11/03-types.html#type-projection))
-  * They are used to implement type lambdas in [docs/HigherKinded-v2.md](https://github.com/lampepfl/dotty/blob/master/docs/HigherKinded-v2.md), the section [Status of #](https://github.com/lampepfl/dotty/blob/master/docs/HigherKinded-v2.md#status-of-) describes their proposed meaning in Dotty.
+  * They are used to represent Java inner classes and to implement type lambdas in [docs/HigherKinded-v2.md](https://github.com/lampepfl/dotty/blob/master/docs/HigherKinded-v2.md), the section [Status of #](https://github.com/lampepfl/dotty/blob/master/docs/HigherKinded-v2.md#status-of-) describes their proposed meaning in Dotty.
+  * See https://github.com/lampepfl/dotty/pull/271#issuecomment-67288571 for a recent discussion on them.
   * They break subtyping transitivity:
 
     ```scala
@@ -42,6 +43,8 @@ Dotty's type system is based on the [DOT calculus](http://lampwww.epfl.ch/~amin/
     }
     ```
     Note that `A <: StructuralA`
+- Type aliases like `type T = A`.
+  * They are very similar to bounded abstract types like `type T >: A <: A`, but `class X extends T` only works with type aliases.
 
 ## Differences between DOT and Dotty for the types they have in common
 - The exact rules for what constitute a valid refinement type in Dotty are not fixed yet, see [checkRefinementNonCyclic](https://github.com/lampepfl/dotty/blob/master/src/dotty/tools/dotc/typer/Checking.scala#L156).
