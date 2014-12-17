@@ -51,7 +51,8 @@ Type -+- ProxyType --+- NamedType ----+--- TypeRef
  `=> T`                    | `ExprType(T)`
  `p { refinedName }`       | `RefinedType(p, refinedName)`
  type of the value `super` | `SuperType`
- `type T >: A <: B`      | `TypeRef` with underlying type `TypeBounds(A, B)`
+ `type T >: A <: B`        | `TypeRef` with underlying type `RealTypeBounds(A, B)`
+ `type T = A`              | `TypeRef` with underlying type `TypeAlias(A)`
  `class p.C ...`           | `ClassInfo(p, C, ...)`
 
 ### Representation of methods
