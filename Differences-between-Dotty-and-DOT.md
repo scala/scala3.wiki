@@ -1,6 +1,6 @@
 Dotty's type system is based on the [DOT calculus](http://lampwww.epfl.ch/~amin/dot/fool.pdf) but is much more rich, this page attempts to list the differences between the two but is not exhaustive. Note that both DOT and Dotty are in-progress work, so this page may change.
 
-# Features of Dotty's type system not present in DOT
+## Features of Dotty's type system not present in DOT
 - Type parameters, higher-kinded types and existential types. They are encoded using refinement types, see [docs/HigherKinded-v2.md](https://github.com/lampepfl/dotty/blob/master/docs/HigherKinded-v2.md)
 - Variance annotations (similiar to [SLS 4.5](http://www.scala-lang.org/files/archive/spec/2.11/04-basic-declarations-and-definitions.html#variance-annotations),
   Dotty additionally has variance annotations on type members).
@@ -43,5 +43,5 @@ Dotty's type system is based on the [DOT calculus](http://lampwww.epfl.ch/~amin/
     ```
     Note that `A <: StructuralA`
 
-# Differences between DOT and Dotty for the types they have in common
+## Differences between DOT and Dotty for the types they have in common
 - The exact rules for what constitute a valid refinement type in Dotty are not fixed yet, see [checkRefinementNonCyclic](https://github.com/lampepfl/dotty/blob/master/src/dotty/tools/dotc/typer/Checking.scala#L156).
