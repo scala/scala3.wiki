@@ -1,8 +1,8 @@
 The types are defined in [dotty/tools/dotc/core/Types.scala](https://github.com/lampepfl/dotty/blob/master/src/dotty/tools/dotc/core/Types.scala)
 
-## Class diagrams
-- [Simplified class diagram](https://martres.me/dotty-types-simplified.pdf)
-- [Complete class diagram](https://martres.me/dotty-types.pdf)
+## Class diagram
+- [PDF](https://martres.me/dotty/dotty-types.pdf)
+- [Source](https://martres.me/dotty/dotty-types.dot), generated with [scaladiagrams](https://github.com/mikeyhu/scaladiagrams) and cleaned by hand.
 
 ## Proxy types and ground types
 A type which inherits `TypeProxy` is a proxy for another type accessible using the
