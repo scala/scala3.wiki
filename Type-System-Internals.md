@@ -73,7 +73,7 @@ val m = MethodType(List("x", "y"),
 ```
 (This is a slightly simplified version, e.g. we write ```Unit``` instead of ```TypeRef(TermRef(ThisType(TypeRef(NoPrefix,<root>)),scala),Unit)```).
 
-Note that a PolyParam refers to a type variable using its index (here A is 0 and B is 1).
+Note that a PolyParam refers to a type parameter using its index (here A is 0 and B is 1).
 ## Subtyping checks
 `topLevelSubType(tp1, tp2)` in [dotty/tools/dotc/core/TypeComparer.scala](https://github.com/lampepfl/dotty/blob/master/src/dotty/tools/dotc/core/TypeComparer.scala) checks if `tp1` is a subtype of `tp2`.
 ### Type rebasing
