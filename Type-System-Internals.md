@@ -76,6 +76,8 @@ Note that a PolyParam refers to a type parameter using its index (here A is 0 an
 ## Subtyping checks
 `topLevelSubType(tp1, tp2)` in [dotty/tools/dotc/core/TypeComparer.scala](https://github.com/lampepfl/dotty/blob/master/src/dotty/tools/dotc/core/TypeComparer.scala) checks if `tp1` is a subtype of `tp2`.
 ### Type rebasing
+**FIXME**: This section is no longer accurate because https://github.com/lampepfl/dotty/pull/331 changed the handling of refined types.
+
 Consider [tests/pos/refinedSubtyping.scala](https://github.com/lampepfl/dotty/blob/master/tests/pos/refinedSubtyping.scala):
 ```scala
 class Test {
