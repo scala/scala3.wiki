@@ -28,8 +28,8 @@ run <OPTIONS> <FILE>
 ```
 
 Here are some useful debugging <OPTIONS>:
-* `-Xprint:all` or `-Xprint:PHASE` -- you can find phase names by searching the `src/dotty/tools/dotc/transform/` for `phaseName`
-* `-Xlog:all` or ditto
+* `-Xprint:all` or `-Xprint:PHASE1,PHASE2,...` -- you can find phase names by searching the `src/dotty/tools/dotc/transform/` for `phaseName`
+* `-Ylog:all` or `-Ylog:PHASE1,PHASE2,...`
 * `-Ycheck:all` types the AST after each phase (the tests do this)
 
 Orthogonally, change some `NoPrinter` to `new Printer` in `src/dotty/tools/dotc/config/Printers.scala` to have more output, specially ones defined by the nice `traceIndented` in the code (cf. `TypeComparer#isSubtype` for example).
