@@ -1,3 +1,9 @@
+### Documentation
+Besides this wiki, the [docs/](https://github.com/lampepfl/dotty/tree/master/docs) directory and the code itself, here are some useful resources:
+#### Talks on Dotty
+- [Compilers are Databases](https://www.youtube.com/watch?v=WxyyJyB_Ssc)
+- [Hands-on Dotty](https://www.youtube.com/watch?v=aftdOFuVU1o)
+
 ### To get started:
 Fork and clone the repository on your machine:
 ```
@@ -44,9 +50,3 @@ Notes:
      * add the Scala library (`Advanced...` > `Add library...` > `Scala library`)
      * add the dotty classfiles (`Add projects...` > `[x] dotty`)
    * then go to `Run Configurations` > `Main$` > `Arguments` and add `${project_loc}/examples/hello.scala`
-
-### Learning more about Dotty
-Besides this wiki, the [docs/](https://github.com/lampepfl/dotty/tree/master/docs) directory and the code itself, here are some useful resources:
-#### Talks on Dotty
-- [Compilers are Databases](https://www.youtube.com/watch?v=WxyyJyB_Ssc)
-- [Hands-on Dotty](https://www.youtube.com/watch?v=aftdOFuVU1o)
