@@ -15,6 +15,7 @@ You need to have scala source in "../scala"
 
 And then, in the console:
 ```
+git clone -b dotty-library git@github.com:DarkDimius/scala.git scala-scala
 sbt compile
 sbt run
 sbt test
@@ -33,7 +34,7 @@ If the tests fail with messages like:
 [error]    at dotty.tools.dotc.parsing.Scanners$Scanner.nextToken(Scanners.scala:169)
 [error]    at test.ScannerTest.scan(ScannerTest.scala:25)
 ```
-it means that you have and old scala/scala clone(probably pre 2.11). Updating it to current master should fix this error.
+it means that you have and old DarkDimius/scala clone(probably pre 2.11). Updating it to current master should fix this error.
 
 ### To use the Scala IDE:
 
