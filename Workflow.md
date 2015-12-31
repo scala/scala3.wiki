@@ -1,4 +1,18 @@
-## Running the test suite:
+## Running
+
+From sbt:
+```
+run <OPTIONS> <FILE>
+```
+
+Here are some useful debugging <OPTIONS>:
+* `-Xprint:all` or `-Xprint:PHASE1,PHASE2,...` -- you can find phase names by searching the `src/dotty/tools/dotc/transform/` for `phaseName`
+* `-Ylog:all` or `-Ylog:PHASE1,PHASE2,...`
+* `-Ycheck:all` types the AST after each phase (the tests do this)
+
+Orthogonally, change some `NoPrinter` to `new Printer` in `src/dotty/tools/dotc/config/Printers.scala` to have more output, specially ones defined by the nice `traceIndented` in the code (cf. `TypeComparer#isSubtype` for example).
+
+## Running
 You'll need to get the Scala sources first:
 ```
 git clone https://github.com/scala/scala.git ../scala
@@ -29,20 +43,6 @@ t: dotty.tools.dotc.core.Types.Type = TypeRef(TermRef(ThisType(TypeRef(NoPrefix,
 scala> val u = t.asInstanceOf[TypeRef].underlying
 u: dotty.tools.dotc.core.Types.Type = TypeBounds(TypeRef(ThisType(TypeRef(NoPrefix,scala)),Nothing), TypeRef(ThisType(TypeRef(NoPrefix,scala)),Any))
 ```
-
-## Running
-
-From sbt:
-```
-run <OPTIONS> <FILE>
-```
-
-Here are some useful debugging <OPTIONS>:
-* `-Xprint:all` or `-Xprint:PHASE1,PHASE2,...` -- you can find phase names by searching the `src/dotty/tools/dotc/transform/` for `phaseName`
-* `-Ylog:all` or `-Ylog:PHASE1,PHASE2,...`
-* `-Ycheck:all` types the AST after each phase (the tests do this)
-
-Orthogonally, change some `NoPrinter` to `new Printer` in `src/dotty/tools/dotc/config/Printers.scala` to have more output, specially ones defined by the nice `traceIndented` in the code (cf. `TypeComparer#isSubtype` for example).
 
 # Pretty-printing
 
