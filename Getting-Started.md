@@ -5,20 +5,17 @@ Besides this wiki, the [docs/](https://github.com/lampepfl/dotty/tree/master/doc
 - [Hands-on Dotty](https://www.youtube.com/watch?v=aftdOFuVU1o)
 
 ### To get started:
-Fork and clone the repository on your machine:
+Clone the repository on your machine:
 ```
-git clone git@github.com:<your github username>/dotty.git
+git clone https://github.com/lampepfl/dotty.git
 cd dotty
 ```
 
-You need to have scala source in "../scala"
-
 And then, in the console:
 ```
-git clone -b dotty-library git@github.com:DarkDimius/scala.git scala-scala
-sbt compile
-sbt run
-sbt test
+git clone https://github.com/scala/scala.git ../scala
+git clone -b dotty-library https://github.com/DarkDimius/scala.git ./scala-scala
+sbt publishLocal
 ```
 
 If the tests fail with messages like:
