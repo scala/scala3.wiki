@@ -18,10 +18,12 @@ You'll need to get the Scala sources first:
 git clone https://github.com/scala/scala.git ../scala
 git clone -b dotty-library https://github.com/DarkDimius/scala.git ./scala-scala
 ```
-Then run:
+Then from sbt:
 ```
-sbt partest
+partest
 ```
+
+**TODO**: document partest options
 
 ## Type Stealer
 
