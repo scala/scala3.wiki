@@ -5,7 +5,10 @@ Besides this wiki, the [docs/](https://github.com/lampepfl/dotty/tree/master/doc
 - [Hands-on Dotty](https://www.youtube.com/watch?v=aftdOFuVU1o)
 
 ### To get started:
-```
+#### Requirements
+Make sure that you are using Java 8 or later, the output of `java -version` should contain `1.8`.
+#### Compiling and running code
+```shell
 git clone https://github.com/lampepfl/dotty.git
 cd dotty
 # Compile code using Dotty
