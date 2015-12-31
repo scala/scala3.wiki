@@ -1,11 +1,10 @@
 ## Type Stealer
 
-Get a Dotty repl from the top-level dotty directory:
+There is no Dotty repl yet, but you can run a Scala 2 repl with the Dotty jar loaded using:
 ```
 ./bin/dotc -repl
 ```
-
-You now have a Scala repl with access to Dotty. In the repl, import the Dotty type stealer and the Dotty types:
+In the repl, import the Dotty type stealer and the Dotty types:
 ```
 scala> import test.DottyTypeStealer._; import dotty.tools.dotc.core.Types._;
 ```
