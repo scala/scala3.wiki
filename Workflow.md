@@ -12,7 +12,7 @@ Here are some useful debugging <OPTIONS>:
 
 Orthogonally, change some `NoPrinter` to `new Printer` in `src/dotty/tools/dotc/config/Printers.scala` to have more output, specially ones defined by the nice `traceIndented` in the code (cf. `TypeComparer#isSubtype` for example).
 
-## Running
+## Running the test suite
 You'll need to get the Scala sources first:
 ```
 git clone https://github.com/scala/scala.git ../scala
