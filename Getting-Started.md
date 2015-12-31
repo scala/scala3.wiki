@@ -5,17 +5,24 @@ Besides this wiki, the [docs/](https://github.com/lampepfl/dotty/tree/master/doc
 - [Hands-on Dotty](https://www.youtube.com/watch?v=aftdOFuVU1o)
 
 ### To get started:
-Clone the repository on your machine:
 ```
 git clone https://github.com/lampepfl/dotty.git
 cd dotty
+# Compile code using Dotty
+./bin/dotc tests/pos/HelloWorld.scala
+# Run it with the proper classpath
+scala -J-Xbootclasspath/a:.:target/scala-2.11/classes/ HelloWorld
 ```
 
-And then, in the console:
+#### Running the test suite:
+You'll need to get the Scala sources first:
 ```
 git clone https://github.com/scala/scala.git ../scala
 git clone -b dotty-library https://github.com/DarkDimius/scala.git ./scala-scala
-sbt publishLocal
+```
+Then run:
+```
+sbt partest
 ```
 
 ### To use the Scala IDE:
