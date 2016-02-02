@@ -1,8 +1,10 @@
 ### Documentation
 Besides this wiki, the [docs/](https://github.com/lampepfl/dotty/tree/master/docs) directory and the code itself, here are some useful resources:
 #### Talks on Dotty
-- [Compilers are Databases](https://www.youtube.com/watch?v=WxyyJyB_Ssc)
-- [Hands-on Dotty](https://www.youtube.com/watch?v=aftdOFuVU1o)
+- [Compilers are Databases](https://www.youtube.com/watch?v=WxyyJyB_Ssc) by Martin Odersky [\[slides\]](http://www.slideshare.net/Odersky/compilers-are-databases)
+- [Making your Scala applications smaller and faster with the Dotty linker](https://www.youtube.com/watch?v=xCeI1ArdXM4) by Dmitry Petrashko [\[slides\]](https://d-d.me/scaladays2015/#/)
+- [Dotty: Exploring the future of Scala](https://www.youtube.com/watch?v=aftdOFuVU1o) by Dmitry Petrashko [\[slides\]](https://d-d.me/scalaworld2015/#/)
+
 
 ### To get started:
 #### Requirements
