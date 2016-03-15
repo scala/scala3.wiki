@@ -18,3 +18,12 @@ If you have `CLASSPATH` defined:
 
 5. Open the `Run Configurations` tab, and edit the `tests` configuration so that it contains
    a `CLASSPATH` variable which reflects the current `CLASSPATH`.
+
+## Running the compiler Main class from Eclipse
+
+1. Navigate to `dotty.tools.dotc.Main`
+2. `Run As... > Scala Application`
+3. `Run Configurations > Main$ > Classpath > Bootstrap entries`:
+   * Add the Scala library (`Advanced...` > `Add library...` > `Scala library`)
+   * Add the Dotty classfiles (`Add projects...` > `[x] dotty`)
+4. `Run Configurations > Main$ > Arguments` and add `${project_loc}/examples/hello.scala`
