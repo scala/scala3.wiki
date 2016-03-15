@@ -1,6 +1,8 @@
 **Contents**
 
 * [Getting Started](https://github.com/lampepfl/dotty/wiki/Getting-Started)  
+* **Using Dotty*
+  * [Using Dotty with IntelliJ IDEA](https://github.com/lampepfl/dotty/wiki/Using-Dotty-with-IntelliJ-IDEA)
 * **Contributing to Dotty**
   * [Building Dotty on Eclipse](https://github.com/lampepfl/dotty/wiki/Building-Dotty-on-Eclipse)
   * [Workflow](https://github.com/lampepfl/dotty/wiki/Workflow)
