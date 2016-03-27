@@ -1,0 +1,1 @@
+See https://github.com/smarter/dotty-example-project for a simple sbt project that compiles code with Dotty
