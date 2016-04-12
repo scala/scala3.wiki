@@ -18,3 +18,7 @@ cd dotty
 # Run it with the proper classpath
 scala -J-Xbootclasspath/a:.:target/scala-2.11/classes/ HelloWorld
 ```
+#### Starting a REPL
+```shell
+./bin/dotc -repl
+```
