@@ -14,5 +14,5 @@ Java 1.8 should be used as the Project/Module SDK. You also need to enable the S
 
 ## Notes
 * Dotty support is experimental, many features including code highlighting and worksheet are not ready yet. 
-* You can download latest version of Dotty without creating a new Dotty SDK with the `Update snapshot` button in Dotty SDK library settings.
+* You can download the latest version of Dotty without creating a new Dotty SDK with the `Update snapshot` button in Dotty SDK library settings.
 * Please report any problems to the [IntelliJ Scala issue tracker](https://youtrack.jetbrains.com/issues/SCL) or write to the [IntelliJ Scala gitter](https://gitter.im/JetBrains/intellij-scala).
