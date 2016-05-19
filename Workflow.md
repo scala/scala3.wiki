@@ -39,15 +39,15 @@ To test a specific test without bootstrap and preliminary tests:
 There is no power mode for the repl yet, but you can inspect types with the type stealer:
 ```
 $ ./bin/dotc -repl
-scala> import test.DottyTypeStealer._; import dotty.tools.dotc.core.Types._;
+scala> import test.DottyTypeStealer._; import dotty.tools.dotc.core._; import Contexts._,Types._;
 ```
 
 Now, you can define types and access their representation. For example:
 ```
-scala> val s = stealType("object o { type X }", "o.X")
-scala> implicit val ctx = s._1
+scala> val s = stealType("class O { type X }", "O#X")
+scala> implicit val ctx: Context = s._1
 scala> val t = s._2(0)
-t: dotty.tools.dotc.core.Types.Type = TypeRef(TermRef(ThisType(TypeRef(NoPrefix,<empty>)),o),X)
+t: dotty.tools.dotc.core.Types.Type = TypeRef(TypeRef(ThisType(TypeRef(NoPrefix,<empty>)),O),X)
 scala> val u = t.asInstanceOf[TypeRef].underlying
 u: dotty.tools.dotc.core.Types.Type = TypeBounds(TypeRef(ThisType(TypeRef(NoPrefix,scala)),Nothing), TypeRef(ThisType(TypeRef(NoPrefix,scala)),Any))
 ```
