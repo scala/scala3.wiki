@@ -36,12 +36,9 @@ To test a specific test without bootstrap and preliminary tests:
 
 ## Type Stealer
 
-There is no Dotty repl yet, but you can run a Scala 2 repl with the Dotty jar loaded using:
+There is no power mode for the repl yet, but you can inspect types with the type stealer:
 ```
-./bin/dotc -repl
-```
-In the repl, import the Dotty type stealer and the Dotty types:
-```
+$ ./bin/dotc -repl
 scala> import test.DottyTypeStealer._; import dotty.tools.dotc.core.Types._;
 ```
 
