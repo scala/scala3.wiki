@@ -19,7 +19,7 @@ git clone -b dotty-library https://github.com/DarkDimius/scala.git ./scala-scala
 ```
 Then from sbt:
 ```
-partest
+partest --show-diff --verbose
 ```
 
 **TODO**: document partest options
@@ -28,11 +28,11 @@ Here are some:
 
 To test a specific test `x/y`: 
 
-    partest tests/partest-generated/x/y
+    partest --show-diff --verbose tests/partest-generated/x/y
 
 To test a specific test without bootstrap and preliminary tests:
 
-    partest-only-no-bootstrap tests/partest-generated/x/y
+    partest-only-no-bootstrap --show-diff --verbose tests/partest-generated/x/y
 
 ## Type Stealer
 
