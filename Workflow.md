@@ -24,6 +24,16 @@ partest
 
 **TODO**: document partest options
 
+Here are some: 
+
+To test a specific test `x/y`: 
+
+    partest tests/partest-generated/x/y
+
+To test a specific test without bootstrap and preliminary tests:
+
+    partest-only-no-bootstrap tests/partest-generated/x/y
+
 ## Type Stealer
 
 There is no Dotty repl yet, but you can run a Scala 2 repl with the Dotty jar loaded using:
