@@ -6,7 +6,7 @@ You may need to redo these steps when the build changes.
    Remove the Scala Compiler container (currently 2.11.4) and add as an external jar
    the latest compiler version in the Ivy cache. This is currently:
    ```
-     .ivy2/cache/me.d-d/scala-compiler/jars/scala-compiler-2.11.5-20151022-113908-7fb0e653fd.jar
+     .ivy2/cache/me.d-d/scala-compiler/jars/scala-compiler-2.11.5-20160322-171045-e19b30b3cd.jar
    ```
    But that might change in the future. Or, copy the latest scala compiler from the cache to a stable name and use that as external jar.
 
