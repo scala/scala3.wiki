@@ -1,5 +1,5 @@
 ## Build setup
-You may need to redo these steps when the build change.
+You may need to redo these steps when the build changes.
 
 1. Run `sbt eclipse`
 2. In dotty, go to `Properties > java build path > Libraries`.
