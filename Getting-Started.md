@@ -16,6 +16,8 @@ Make sure that you are using Java 8 or later, the output of `java -version` shou
 ```shell
 git clone https://github.com/lampepfl/dotty.git
 cd dotty
+# Clone dotty-compatible stdlib. Needed for running the test suite.
+git clone -b dotty-library https://github.com/DarkDimius/scala.git scala-scala
 # Compile code using Dotty
 ./bin/dotc tests/pos/HelloWorld.scala
 # Run it with the proper classpath
