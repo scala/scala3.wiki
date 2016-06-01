@@ -28,11 +28,11 @@ Here are some:
 
 To test a specific test `tests/x/y.scala` (for example `tests/pos/t210.scala`): 
 
-    partest --show-diff --verbose tests/partest-generated/x/y
+    partest --show-diff --verbose tests/partest-generated/x/y.scala
 
 To test a specific test without bootstrap and preliminary tests:
 
-    partest-only-no-bootstrap --show-diff --verbose tests/partest-generated/x/y
+    partest-only-no-bootstrap --show-diff --verbose tests/partest-generated/x/y.scala
 
 ## Type Stealer
 
