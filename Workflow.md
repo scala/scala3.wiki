@@ -26,7 +26,7 @@ partest --show-diff --verbose
 
 Here are some: 
 
-To test a specific test `x/y`: 
+To test a specific test `tests/x/y.scala` (for example `tests/pos/t210.scala`): 
 
     partest --show-diff --verbose tests/partest-generated/x/y
 
