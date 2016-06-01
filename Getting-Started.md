@@ -21,9 +21,9 @@ git clone -b dotty-library https://github.com/DarkDimius/scala.git scala-scala
 # Compile code using Dotty
 ./bin/dotc tests/pos/HelloWorld.scala
 # Run it with the proper classpath
-scala -J-Xbootclasspath/a:.:target/scala-2.11/classes/ HelloWorld
+./bin/dotr HelloWorld
 ```
 ##### Starting a REPL
 ```shell
-./bin/dotc -repl
+./bin/dotr
 ```
