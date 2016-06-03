@@ -5,6 +5,12 @@ From sbt:
 run <OPTIONS> <FILE>
 ```
 
+From terminal:
+
+```bash
+$ ./bin/dotc <OPTIONS> <FILE>
+```
+
 Here are some useful debugging <OPTIONS>:
 * `-Xprint:all` or `-Xprint:PHASE1,PHASE2,...` -- you can find phase names by searching the `src/dotty/tools/dotc/transform/` for `phaseName`
 * `-Ylog:all` or `-Ylog:PHASE1,PHASE2,...`
