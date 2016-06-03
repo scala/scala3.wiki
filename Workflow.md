@@ -7,7 +7,7 @@ run <OPTIONS> <FILE>
 
 From terminal:
 
-```bash
+```
 $ ./bin/dotc <OPTIONS> <FILE>
 ```
 
