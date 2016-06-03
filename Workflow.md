@@ -30,6 +30,7 @@ partest --show-diff --verbose
 
 ### Running single tests
 
+Running a single test assumes that you've already run the test-suite once (e.g. `partest`).
 To test a specific test `tests/x/y.scala` (for example `tests/pos/t210.scala`): 
 
     runPartestRunner --show-diff --verbose tests/partest-generated/x/y.scala
