@@ -32,7 +32,7 @@ partest --show-diff --verbose
 
 To test a specific test `tests/x/y.scala` (for example `tests/pos/t210.scala`): 
 
-    partest --show-diff --verbose tests/partest-generated/x/y.scala
+    partest-only-no-bootstrap --show-diff --verbose tests/partest-generated/x/y.scala
 
 Currently this will re-run some tests and do some preprocessing because of the way partest has been set up.
 
