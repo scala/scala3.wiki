@@ -15,3 +15,4 @@
     * [Backend Internals](https://github.com/lampepfl/dotty/wiki/Backend-Internals)
     * [Migrating Code from Scalac](https://github.com/lampepfl/dotty/wiki/Migrating-Code-from-Scalac)
 * [Differences between Dotty and DOT](https://github.com/lampepfl/dotty/wiki/Differences-between-Dotty-and-DOT)
+* [Benchmarks](https://github.com/lampepfl/dotty/wiki/Benchmarks)
