@@ -10,9 +10,12 @@ This page is an attempt at providing a write-up of what happened in Dotty every 
 
 ### Dottydoc
 
-The dotty version of Scaladoc was implemented by @felixmulder during
-as his Google Summer of Code project. It differs from the old way Scaladoc
-worked in some ways - but supports most of its features.
+The dotty version of Scaladoc was implemented
+by [@felixmulder](http://github.com/felixmulder) during his Google
+Summer of Code project. It differs from the old way Scaladoc worked
+in some ways - but supports most of its features. It is also much
+faster - taking only 20 seconds to generate documentation for the
+standard library.
 
 The new architecture enables the user to specify a template and resources to
 be used when generating the static site - or it can produce a JSON
