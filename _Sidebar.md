@@ -1,6 +1,7 @@
 **Contents**
 
-* [Getting Started](https://github.com/lampepfl/dotty/wiki/Getting-Started)  
+* [Getting Started](https://github.com/lampepfl/dotty/wiki/Getting-Started)
+* [This Month in Dotty](https://github.com/lampepfl/dotty/wiki/This-Month-in-Dotty)
 * **Using Dotty**
   * [Using Dotty with sbt projects](https://github.com/lampepfl/dotty/wiki/Using-Dotty-with-sbt-projects)
   * [Using Dotty with IntelliJ IDEA](https://github.com/lampepfl/dotty/wiki/Using-Dotty-with-IntelliJ-IDEA)
