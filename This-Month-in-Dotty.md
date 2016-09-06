@@ -30,6 +30,10 @@ The new architecture enables the user to specify a template and resources to be 
 
 The templating language currently supported is Mustache, you can find a more complete explanation of the new tool in the related [PR](https://github.com/lampepfl/dotty/pull/1453).
 
+### Exhaustivity and redundancy check
+
+Exhaustivity and redundancy check of pattern matching is implemented ([#1364](https://github.com/lampepfl/dotty/pull/1364)). This implementation is a complete rewrite, which is simpler than the current implementation in Scala. The initial testing shows that it fixes many [open issues](https://github.com/lampepfl/dotty/pull/1364) about GADTs and path-dependent types. Interested readers can find more details [here](https://dl.dropboxusercontent.com/u/54580502/patmat-scala16.pdf).
+
 ### Error messages improvements
 ...
 
