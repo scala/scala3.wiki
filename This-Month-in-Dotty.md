@@ -21,7 +21,7 @@ The new architecture enables the user to specify a template and resources to
 be used when generating the static site - or it can produce a JSON
 representation of the documented library.
 
-```
+```text
                          source files
                                |
                                v
