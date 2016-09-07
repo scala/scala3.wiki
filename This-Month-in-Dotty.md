@@ -38,4 +38,5 @@ Exhaustivity and redundancy check of pattern matching is implemented ([#1364](ht
 ...
 
 ### Tree printing improvements (`-Xprint-diff`)
-...
+* Now `-Xprint` will not print the tree at some phase if it has not changed since the last print.
+* In addition to `-Xprint`, one can add `-Xprint-diff` to print in green the parts of the tree string that have changed. There is also `-Xprint-diff-del` which does the same as `-Xprint-diff` and in addition prints in red the parts of the tree that were replaced or deleted.
