@@ -3,7 +3,30 @@
 This page is an attempt at providing a write-up of what happened in Dotty every month, inspired by [This Week in Rust](https://this-week-in-rust.org). The proposed workflow is to collaborate on the write-up on this wiki page, then publish it on a blog and reset the wiki page every month.
 
 ### Phantom types
-...
+Phantom classes are types for which instances have no runtime use. For this purpose the phase `PhantomRefErasure` will remove all term references that derive from `PantomAny`. `PhantomDeclErasure` will remove all classes/traits that extends `PhantomAny` and members that return a Phantom type.
+
+The lattice bounded by `PhantomAny` and `PhantomNothing` is completely disjoint of the runtime types (`Any`/`Nothing`). Therefore if `PhantomNothing <: P <: PhantomAny` then `Nothing <: P <: Any` is false. Conversely if `Nothing <: T <: Any` then `PhantomNothing <: T <: PhantomAny` is false.
+
+`PhantomRefErasure` will remove:
+* Parameters that are subtype of `PhantomAny`.
+* Arguments that are subtype of `PhantomAny`.
+* Calls to functions that return a value of subtype of `PhantomAny`.
+* Functions definitions that return a subtype of `PhantomAny` are not modified even if they have phantom parameters. These are handled by `PhantomDeclErasure`.
+
+`PhantomDeclErasure` will remove:
+* Value or method definitions that return a value of a subtype of `PhantomAny`.
+* Classes and traits that extend `PhantomAny`.
+
+Additional restrictions:
+* Expressions of phantom types can not be used in statement position.
+* Expressions of phantom types can not be if branching expressions `if`, `match` and `try`.
+* Cannot use 'return' on phantom objects.
+* `val`, `lazy val` and `var` cannot hold phantom values.
+* `def`, `val`, `lazy val` and `var` cannot be used in phantom classes.
+  Phantom modules can define `def` if they return return a phantom.
+  It is still possible to implement methods on phantom classes using implicit classes.
+* Instantiation of anonymous phantom classes is disallowed.
+
 
 ### Direct higher-kinded types implementation
 ...
