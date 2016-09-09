@@ -3,7 +3,9 @@
 This page is an attempt at providing a write-up of what happened in Dotty every month, inspired by [This Week in Rust](https://this-week-in-rust.org). The proposed workflow is to collaborate on the write-up on this wiki page, then publish it on a blog and reset the wiki page every month.
 
 ### Phantom types
-Phantom classes are types for which instances have no runtime use. For this purpose the phase `PhantomRefErasure` will remove all term references that derive from `PantomAny`. `PhantomDeclErasure` will remove all classes/traits that extends `PhantomAny` and members that return a Phantom type.
+The main motivation behind the phantom types is to provide zero overhead proof static evidences. We already have such kind of static evidences with `=:=` and `<:<` but without true phantom types are materialized in runtime even though they are never used. In the future we also intend to use these evidences to model function capabilities such as a `CanThrow[E]` evidence which would make a function explicitly ask permission to be able to throw some exception.
+
+Phantom classes are types for which instances have no runtime use, as such they are safely erasable by design. For this purpose the phase `PhantomRefErasure` will remove all term references that derive from `PantomAny`. `PhantomDeclErasure` will remove all classes/traits that extends `PhantomAny` and members that return a Phantom type.
 
 The lattice bounded by `PhantomAny` and `PhantomNothing` is completely disjoint of the runtime types (`Any`/`Nothing`). Therefore if `PhantomNothing <: P <: PhantomAny` then `Nothing <: P <: Any` is false. Conversely if `Nothing <: T <: Any` then `PhantomNothing <: T <: PhantomAny` is false.
 
