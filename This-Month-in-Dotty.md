@@ -8,23 +8,23 @@ Phantom classes are types for which instances have no runtime use. For this purp
 The lattice bounded by `PhantomAny` and `PhantomNothing` is completely disjoint of the runtime types (`Any`/`Nothing`). Therefore if `PhantomNothing <: P <: PhantomAny` then `Nothing <: P <: Any` is false. Conversely if `Nothing <: T <: Any` then `PhantomNothing <: T <: PhantomAny` is false.
 
 ```
-           +-----+                                    +------------+
-           | Any |                                    | PhantomAny |
-    +------+-----+----+                        +------+-+----------+-----+
-    |                 |                        |        |                |
-+---v----+       +----v---+                 +--v--+  +--v--+      +------v-----+
-| AnyRef |       | AnyVal |                 | =:= |  | <:< |      | Capability |
-+---+----+       +----+---+                 +--+--+  +----++      +------+-----+
-    |                 |                        |          |              |
- +--v---+             |                        |          |              |
- | Null |             |                        |          |              |
- +------+             |                        |          |              |
-    |                 |                        |          |              |
-    +-------+   +-----+                        +-------+  |       +------+
-            |   |                                      |  |       |
-         +--v---v--+                                +--v--v-------v--+
-         | Nothing |                                | PhantomNothing |
-         +---------+                                +----------------+
+           +-----+                           +------------+
+           | Any |                           | PhantomAny |
+    +------+-----+----+               +------+-+----------+-----+
+    |                 |               |        |                |
++---v----+       +----v---+        +--v--+  +--v--+      +------v-----+
+| AnyRef |       | AnyVal |        | =:= |  | <:< |      | Capability |
++---+----+       +----+---+        +--+--+  +----++      +------+-----+
+    |                 |               |          |              |
+ +--v---+             |               |          |              |
+ | Null |             |               |          |              |
+ +------+             |               |          |              |
+    |                 |               |          |              |
+    +-------+   +-----+               +-------+  |       +------+
+            |   |                             |  |       |
+         +--v---v--+                       +--v--v-------v--+
+         | Nothing |                       | PhantomNothing |
+         +---------+                       +----------------+
 ```
 
 `PhantomRefErasure` will remove:
