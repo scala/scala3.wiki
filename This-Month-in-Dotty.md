@@ -19,6 +19,7 @@ The lattice bounded by `PhantomAny` and `PhantomNothing` is completely disjoint 
  +--v---+             |                        |          |              |
  | Null |             |                        |          |              |
  +------+             |                        |          |              |
+    |                 |                        |          |              |
     +-------+   +-----+                        +-------+  |       +------+
             |   |                                      |  |       |
          +--v---v--+                                +--v--v-------v--+
