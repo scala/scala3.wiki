@@ -12,36 +12,28 @@ $ ./bin/dotc <OPTIONS> <FILE>
 ```
 
 Here are some useful debugging <OPTIONS>:
-* `-Xprint:all` or `-Xprint:PHASE1,PHASE2,...` -- you can find phase names by searching the `src/dotty/tools/dotc/transform/` for `phaseName`
-* `-Ylog:all` or `-Ylog:PHASE1,PHASE2,...`
-* `-Ycheck:all` types the AST after each phase (the tests do this)
 
-Orthogonally, change some `NoPrinter` to `new Printer` in `src/dotty/tools/dotc/config/Printers.scala` to have more output, specially ones defined by the nice `traceIndented` in the code (cf. `TypeComparer#isSubtype` for example).
+* `-Xprint:PHASE1,PHASE2,...` or `-Xprint:all`: prints the `AST` after each specified phase. Phase names can be found by searching `src/dotty/tools/dotc/transform/` for `phaseName`.
+
+* `-Ylog:PHASE1,PHASE2,...` or `-Ylog:all`: enables `ctx.log("")` logging for the specified phase.
+
+* `-Ycheck:all` verifies the consistency of `AST` nodes between phases, in particular checks that types do not change. Some phases currently can't be `Ycheck`ed, therefore in the tests we run: `-Ycheck:tailrec,resolveSuper,mixin,restoreScopes,labelDef`.
+
+Additional logging information can be obtained by changes some `noPrinter` to `new Printer` in `src/dotty/tools/dotc/config/Printers.scala`. This enables the `subtyping.println("")` and `ctx.traceIndented("", subtyping)` style logging.
 
 ## Running tests
-You'll need to get the Scala 2 sources first, since one of the test compiles part of the standard library:
-```
-git clone -b dotty-library https://github.com/DarkDimius/scala.git ./scala-scala
-```
-Then from sbt:
+
+From sbt:
+
 ```
 partest --show-diff --verbose
 ```
 
-### Running single tests
+## Inspecting Trees with Type Stealer
 
-To test a specific test `tests/x/y.scala` (for example `tests/pos/t210.scala`): 
-
-    partest-only-no-bootstrap --show-diff --verbose tests/partest-generated/x/y.scala
-
-Currently this will re-run some tests and do some preprocessing because of the way partest has been set up.
-
-
-## Type Stealer
-
-There is no power mode for the repl yet, but you can inspect types with the type stealer:
+There is no power mode for the REPL yet, but you can inspect types with the type stealer:
 ```
-$ ./bin/dotc -repl
+$ ./bin/dotr
 scala> import test.DottyTypeStealer._; import dotty.tools.dotc.core._; import Contexts._,Types._;
 ```
 
