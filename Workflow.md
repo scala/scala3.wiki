@@ -29,6 +29,13 @@ From sbt:
 partest --show-diff --verbose
 ```
 
+## Running single tests
+
+To test a specific test tests/x/y.scala (for example tests/pos/t210.scala):
+
+partest-only-no-bootstrap --show-diff --verbose tests/partest-generated/x/y.scala
+Currently this will re-run some tests and do some preprocessing because of the way partest has been set up.
+
 ## Inspecting Trees with Type Stealer
 
 There is no power mode for the REPL yet, but you can inspect types with the type stealer:
