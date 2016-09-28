@@ -2,7 +2,7 @@
 
 This page is an attempt at providing a write-up of what happens in Dotty every month, inspired by [This Week in Rust](https://this-week-in-rust.org).
 
-### Phantom types
+### Phantom types (not merged yet)
 The main motivation behind the phantom types is to provide zero overhead proof static evidences. We already have such kind of static evidences with `=:=` and `<:<` but without true phantom types are materialized in runtime even though they are never used. In the future we also intend to use these evidences to model function capabilities such as a `CanThrow[E]` evidence which would make a function explicitly ask permission to be able to throw some exception.
 
 Phantom classes are types for which instances have no runtime use, as such they are safely erasable by design. For this purpose the phase `PhantomRefErasure` will remove all term references that derive from `PantomAny`. `PhantomDeclErasure` will remove all classes/traits that extends `PhantomAny` and members that return a Phantom type.
