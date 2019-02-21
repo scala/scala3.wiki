@@ -1,5 +1,2 @@
-Welcome to the dotty wiki!
-
-Page index / navigation is on the right side of the page.
-
-Searching the wiki: install [this Chrome Extension / Greasemonkey script](https://github.com/linyows/github-wiki-search) or [use Google](https://www.google.ch/#q=site:github.com%2Flampepfl%2Fdotty%2Fwiki)
+* [Dotty Home Page](https://dotty.epfl.ch)
+* [Incompatibilities with scalac](https://github.com/lampepfl/dotty/wiki/Known-incompatibilities-with-scalac)
