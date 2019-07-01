@@ -39,4 +39,19 @@ class B extends A { override def opt = Some(1) }
 val some: Some[Int] = (new B).opt // Error in Dotty
 ```
 
+## Private member types not visible in public API [#5831](https://github.com/lampepfl/dotty/issues/5831)
+
+The following code compiles in Scalac, but not in Dotty:
+
+```Scala
+trait Matchers { matchers =>
+  private sealed trait Collected extends Product with Serializable
+  def foo[T](collected: Collected, xs: scala.collection.GenTraversable[T]): Int  = 3
+}
+object Matchers extends Matchers
+```
+
+The reason is that the private type `Collected` should not be visible in the signature of 
+the public method `foo`.
+
 _Initially Migrated from https://github.com/lampepfl/dotty/issues/1473 and https://github.com/lampepfl/dotty/issues/4027_
